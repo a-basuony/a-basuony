@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ahmed Basuony <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
+https://claude.com/cai/oauth/authorize?code=true&client_id=9d1c250a-e61b-44d9-88ed-5944d1962f5e&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A50275%2Fcallback&scope=org%3Acreate_api_key+user%3Aprofile+user%3Ainference+user%3Asessions%3Aclaude_code+user%3Amcp_servers+user%3Afile_upload+user%3Aplugins+user%3Aprivacy_consents%3Awrite+org%3Adesktop_config&code_challenge=c4ax40x_Dq8ssW_hKJEmEXXeJziDdxjtjCuuADe-bk8&code_challenge_method=S256&state=fqtuBb7kUfdJxdcOz2xEQteifAC-fIp-VLAbZuu7y0Y
 <h3 align="center">Full Stack MERN Developer | React.js | Next.js | Node.js | NestJS</h3>
 
 <p align="center">
